@@ -1,212 +1,74 @@
 <!DOCTYPE html>
-<html lang="en" data-site-base="https://nanni-archive.neocities.org/">
-<head>
- <link rel="icon" type="image/gif" href="https://cdn-icons-png.flaticon.com/512/16572/16572640.png">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script src="https://nanni-archive.neocities.org/js/layout.js"></script>
-  <meta name="description" content="nanni-archive">
-  <meta name="keywords" content="blog personal, nanni, anime, pink aesthetic, 90s web">
-  <meta name="author" content="Nanni">
-  <title>nanni-archive</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Silkscreen&display=swap" rel="stylesheet">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://nanni-archive.neocities.org/css/styles.css">
-  <link rel="stylesheet" href="css/requests.css">
-</head>
-<body>
-<div class="page">
-
-  <header class="header" id="site-header"></header>
-
-  <section class="requests-hero">
-    <h1><span class="pixel-star">✦</span> REQUESTS <span class="pixel-star">✦</span></h1>
-    <p class="tagline">Ask for tutorials or ideas for the kawaii website ♡</p>
-  </section>
-
-  <div class="requests-layout">
-
-    <div class="cbox-wrapper">
-
-      <div class="nanni-comments">
-
-        <h3>✦ LEAVE YOUR REQUEST ✦</h3>
-
-        <p class="comment-intro">
-          Tell me which tutorial you'd like to see next ♡
+<html data-site-base="https://nanni-archive.neocities.org/" lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <link href="https://nanni-archive.neocities.org/img/favicon.svg" rel="icon" type="image/svg+xml"/>
+    <link href="https://nanni-archive.neocities.org/img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+    <link href="https://nanni-archive.neocities.org/img/apple-touch-icon.png" rel="apple-touch-icon"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <script src="https://nanni-archive.neocities.org/js/layout.js"></script>
+    <meta content="nanni-archive" name="description"/>
+    <meta content="blog personal, nanni, anime, pink aesthetic, 90s web" name="keywords"/>
+    <meta content="Nanni" name="author"/>
+    <title>
+      nanni-archive
+    </title>
+    <meta content="nanni-archive" property="og:site_name"/>
+    <meta content="website" property="og:type"/>
+    <meta content="nanni-archive" property="og:title"/>
+    <meta content="nanni-archive" property="og:description"/>
+    <meta content="https://nanni-archive.neocities.org/requests.html" property="og:url"/>
+    <meta content="https://nanni-archive.neocities.org/img/preview.png" property="og:image"/>
+    <meta content="summary_large_image" name="twitter:card"/>
+    <meta content="#f06292" name="theme-color"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&amp;family=Silkscreen&amp;display=swap" rel="stylesheet"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://nanni-archive.neocities.org/css/styles.css" rel="stylesheet"/>
+    <link href="css/requests.css?v=20261228" rel="stylesheet"/>
+    <link href="css/contraste.css?v=20261228" rel="stylesheet"/>
+    <link href="css/banner-plus.css?v=20261228" rel="stylesheet"/>
+    <link href="css/night.css?v=20261228" rel="stylesheet"/>
+    <link href="css/matcha.css?v=20261228" rel="stylesheet"/>
+    <link href="css/extras.css?v=20261228" rel="stylesheet"/>
+  </head>
+  <body data-page="requests">
+    <div class="page">
+      <header class="header" id="site-header"></header>
+      <section class="requests-hero">
+        <h1 data-es-html='&lt;span class="pixel-star"&gt;✦&lt;/span&gt; PEDIDOS &lt;span class="pixel-star"&gt;✦&lt;/span&gt;'>
+          <span class="pixel-star">✦</span>
+          REQUESTS
+          <span class="pixel-star">✦</span>
+        </h1>
+        <p class="tagline" data-es="Pide tutoriales o ideas para el sitio kawaii ♡">
+          Ask for tutorials or ideas for the kawaii website ♡
         </p>
-
-        <input 
-          id="comment-name"
-          type="text"
-          placeholder="Your name ♡">
-
-        <textarea 
-          id="comment-message"
-          placeholder="Your tutorial idea..."></textarea>
-
-        <button class="comment-send" onclick="sendComment()">
-          SEND
-        </button>
-
-        <div id="comments-list">
-           ✦ loading messages... ✦
+      </section>
+      <div class="requests-layout">
+        <div class="cbox-wrapper">
+          <div class="nanni-comments">
+            <h3 data-es="✦ DEJA TU PEDIDO ✦">
+              ✦ LEAVE YOUR REQUEST ✦
+            </h3>
+            <p class="comment-intro" data-es="Dime qué tutorial te gustaría ver después ♡">
+              Tell me which tutorial you'd like to see next ♡
+            </p>
+            <input id="comment-name" placeholder="Your name ♡" type="text" data-es-placeholder="Tu nombre ♡"/>
+            <textarea id="comment-message" placeholder="Your tutorial idea..." data-es-placeholder="Tu idea de tutorial..."></textarea>
+            <button class="comment-send" data-es="ENVIAR" onclick="sendComment()">
+              SEND
+            </button>
+            <div id="comments-list" data-es="✦ cargando mensajes... ✦">
+              ✦ loading messages... ✦
+            </div>
+          </div>
         </div>
-
+        <a class="btn-back" href="https://nanni-archive.neocities.org/tutoriales" data-es="VOLVER A TUTORIALES">BACK TO TUTORIALS</a>
       </div>
-
     </div>
-
-    <a href="https://nanni-archive.neocities.org/tutoriales" class="btn-back">BACK TO TUTORIALS</a>
-
-  </div>
-
-</div>
-
-<script>
-const API = "https://script.google.com/macros/s/AKfycbwNMCVShoJcYUH36yjeCTfnqJqpp1ZSFUs2nPS0Me_msbwKLRKO5X_p7AIY-SedgQo/exec";
-const PAGE = "tutoriales";
-
-function loadComments(){
-
-  const oldScript = document.getElementById("comments-loader");
-
-  if(oldScript){
-    oldScript.remove();
-  }
-
-  const script = document.createElement("script");
-
-  script.id = "comments-loader";
-
-  script.src =
-  API +
-  "?page=" +
-  PAGE +
-  "&callback=showComments";
-
-  document.body.appendChild(script);
-
-}
-
-function escapeHTML(text){
-
-  return text
-  .replace(/&/g,"&amp;")
-  .replace(/</g,"&lt;")
-  .replace(/>/g,"&gt;")
-  .replace(/"/g,"&quot;")
-  .replace(/'/g,"&#039;");
-
-}
-
-function showComments(comments){
-
-  const box = document.getElementById("comments-list");
-
-  if(!comments.length){
-
-    box.innerHTML = `
-      <p class="empty-comments">
-      No requests yet ♡
-      </p>
-    `;
-
-    return;
-
-  }
-
-  box.innerHTML = "";
-
-  [...comments].reverse().forEach(comment => {
-
-    box.innerHTML += `
-
-    <div class="comment-card">
-
-      <div class="comment-name">
-
-        ${escapeHTML(comment.name)}
-
-      </div>
-
-      <div class="comment-date">
-
-        ${new Date(comment.date).toLocaleDateString()}
-
-      </div>
-
-      <p>
-
-        ${escapeHTML(comment.message)}
-
-      </p>
-
-    </div>
-
-    `;
-
-  });
-
-}
-
-async function sendComment(){
-
-const name =
-document.getElementById("comment-name")
-.value
-.trim();
-
-const message =
-document.getElementById("comment-message")
-.value
-.trim();
-
-if(!name || !message){
-
-alert("Please write your name and message ♡");
-
-return;
-
-}
-
-fetch(API,{
-
-method:"POST",
-
-mode:"no-cors",
-
-body:new URLSearchParams({
-
-page:PAGE,
-
-name:name,
-
-website:"",
-
-message:message
-
-})
-
-});
-
-document.getElementById("comment-name").value="";
-
-document.getElementById("comment-message").value="";
-
-setTimeout(()=>{
-
-loadComments();
-
-},1500);
-
-}
-
-loadComments();
-</script>
-
-</body>
+    <script src="js/requests.js?v=20261228"></script>
+    <script src="js/general.js?v=20261228"></script>
+  </body>
 </html>
